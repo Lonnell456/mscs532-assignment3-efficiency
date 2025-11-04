@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+
+# Archives / large outputs
+*.zip
+*.tar*
+*.gz
+*.7z
